@@ -1,0 +1,23 @@
+Subject: Weekly Product Pulse + Customer Clarification — 2026-12-05
+
+## Weekly Product Pulse
+**Top Themes:** Exit load confusion on MF redemptions, app/chart lag, and support delays.
+
+**Key Observation:** Users conflate Groww's zero-commission platform with zero AMC exit loads.
+
+**Action Ideas:**
+1. Show exact exit load % and amount on the redeem confirmation screen.
+2. Add a 365-day holding-period badge on MF holdings.
+3. Surface direct tax-report download links in the portfolio tab.
+
+## Reusable Support Snippet: Exit Load Misunderstanding
+- Exit load is a fee charged by the AMC (not Groww) if you redeem units before the specified holding period.
+- For most equity mutual funds, exit load is 1% if redeemed within 365 days of allotment.
+- Each SIP installment has its own 365-day holding period from its allotment date.
+- The exit load is deducted directly from your redemption NAV/amount.
+- ELSS funds have a 3-year lock-in and typically 0% exit load after lock-in.
+
+Sources:
+- https://groww.in/p/exit-load-in-mutual-funds
+- https://www.amfiindia.com/investor-corner/knowledge-center/exit-load.html
+Last checked: 2026-12-05
